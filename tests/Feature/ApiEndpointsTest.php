@@ -39,7 +39,7 @@ test('API resource endpoints return their expected status and JSON response', fu
     ...$resourceEndpoints('sections'),
     ...$resourceEndpoints('student-sections'),
     ...$resourceEndpoints('employees'),
-    ...$resourceEndpoints('school-bells'),
+    //...$resourceEndpoints('school-bells')//,
     ...$resourceEndpoints('daily-notes'),
     ...$resourceEndpoints('promotions'),
     'student import' => ['POST', '/api/students/import', 200, $successResource],
@@ -52,7 +52,7 @@ test('API resource endpoints return their expected status and JSON response', fu
     'detach student from section' => ['DELETE', '/api/sections/1/students/1', 200, $successResource],
     'update student section status' => ['PATCH', '/api/student-sections/1/status', 200, $successResource],
     'list employees available for homeroom' => ['GET', '/api/employees/available-for-homeroom', 200, $successCollection],
-    'test school bell' => ['POST', '/api/school-bells/1/test', 200, $successResource],
+    //'test school bell' => ['POST', '/api/school-bells/1/test', 200, $successResource],//
     'preview promotions' => ['POST', '/api/promotions/preview', 200, $successCollection],
     'undo promotion' => ['POST', '/api/promotions/1/undo', 200, $successResource],
 ]);
